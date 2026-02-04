@@ -14,7 +14,7 @@ enum TaskListModuleBuilder {
         let repo = TodoRepositoryImpl(local: localStore, service: todosService)
 
         let interactor = TaskListInteractor(repo: repo)
-        let router = TaskListRouter(viewController: view)
+        let router = TaskListRouter(viewController: view, repo: repo)
         let presenter = TaskListPresenter(
             view: view,
             interactor: interactor,

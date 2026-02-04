@@ -1,0 +1,67 @@
+# ======================
+# Xcode
+# ======================
+DerivedData/
+build/
+*.xcuserstate
+*.xcuserdata/
+
+# User-specific settings
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# ======================
+# Swift / Build
+# ======================
+.swiftpm/
+.build/
+
+# ======================
+# CocoaPods
+# ======================
+Pods/
+Podfile.lock
+
+# ======================
+# Carthage
+# ======================
+Carthage/Build/
+
+# ======================
+# Fastlane
+# ======================
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# macOS
+# ======================
+.DS_Store
+
+# ======================
+# CoreData
+# ======================
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# ======================
+# Test Artifacts
+# ======================
+*.gcda
+*.gcno
+*.xcresult
+
+# ======================
+# Environment / Secrets
+# ======================
+*.env

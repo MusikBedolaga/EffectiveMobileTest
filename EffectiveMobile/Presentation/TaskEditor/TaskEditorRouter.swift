@@ -1,8 +1,14 @@
-//
-//  TaskEditorRouter.swift
-//  EffectiveMobile
-//
-//  Created by Муса Зарифянов on 04.02.2026.
-//
+import UIKit
 
-import Foundation
+final class TaskEditorRouter: TaskEditorRouterProtocol {
+
+    private weak var viewController: UIViewController?
+
+    init(viewController: UIViewController) {
+        self.viewController = viewController
+    }
+
+    func close() {
+        viewController?.navigationController?.popViewController(animated: true)
+    }
+}
